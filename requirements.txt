@@ -1,0 +1,4 @@
+# Picamera2 is platform-dependent; use the Raspberry Pi OS system package.
+# eSpeak is a separate system dependency.
+numpy
+opencv-python
